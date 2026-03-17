@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Cart</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    <link rel="stylesheet" href="style.css">
+
+  </head>
+  <body>
+    <h1>🛒 Shopping Cart Calculator</h1>
+    <div class="container">
+      <div class="controls">
+        <select id="cartSelector" onchange="fetchCart(this.value)">
+          <option value="1">Cart 1</option>
+          <option value="2">Cart 2</option>
+          <option value="3">Cart 3</option>
+          <option value="4">Cart 4</option>
+          <option value="5">Cart 5</option>
+        </select>
+      </div>
+      <div id="cartInfo"></div>
+      <div id="cartItems"></div>
+      <div id="totals"></div>
+    </div>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>
